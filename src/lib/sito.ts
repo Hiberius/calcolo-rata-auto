@@ -6,7 +6,7 @@
  */
 export const URL_SITO = 'https://ratavera.hiberius.workers.dev';
 
-export const EMAIL_CONTATTO = 'hiberius@gmail.com';
+export const EMAIL_CONTATTO = 'christian@generationl.agency';
 /** Il codice è pubblico: il piede del sito e i dati strutturati della home rimandano qui. */
 export const REPO_GITHUB = 'https://github.com/Hiberius/calcolo-rata-auto';
 export const DATA_AGGIORNAMENTO_TESTI = '2026-10-31';

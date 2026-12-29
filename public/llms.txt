@@ -5,7 +5,7 @@
 In italiano: legge il preventivo di finanziamento auto e mostra quanto paghi davvero, quanto costa il credito, il TAEG ricalcolato e cosa succede alla fine con la maxi rata.
 
 Source code: https://github.com/Hiberius/calcolo-rata-auto
-Contact: hiberius@gmail.com (open to acquisition, licensing, white-label, paid pilots, collaboration)
+Contact: christian@generationl.agency (open to acquisition, licensing, white-label, paid pilots, collaboration)
 
 ## Pages
 

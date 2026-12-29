@@ -1,28 +1,14 @@
-<p align="center">
-  <img src="docs/img/social-preview.png" alt="Rata Vera: how much do you really pay for a car on instalments? The three-act scene showing estimated car value against remaining debt." width="100%">
-</p>
+<p><a href="https://ratavera.hiberius.workers.dev"><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="€99 a month. And in total? A pink toy car with two price tags: 99 euro a month, and 18,253.25 euro in total."></picture></a></p>
 
-<p align="center">
-  <a href="https://github.com/Hiberius/calcolo-rata-auto/actions/workflows/ci.yml"><img src="https://github.com/Hiberius/calcolo-rata-auto/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/Hiberius/calcolo-rata-auto/actions/workflows/codeql.yml"><img src="https://github.com/Hiberius/calcolo-rata-auto/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
-  <a href="#quality-gate"><img src="https://img.shields.io/badge/tests-217%20unit%20%2B%2040%20E2E-brightgreen" alt="Tests: 217 unit + 40 E2E"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="https://astro.build/"><img src="https://img.shields.io/badge/Astro-5-BC52EE?logo=astro&logoColor=white" alt="Astro 5"></a>
-  <a href="https://workers.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"></a>
-  <a href="#built-with"><img src="https://img.shields.io/badge/built%20with-Claude%20Fable%205.1%20%C2%B7%20Ultracode-FF1E7A.svg" alt="Built with Claude Fable 5.1 · Ultracode"></a>
-</p>
+# Rata Vera: what a car on instalments really costs
 
-# Rata Vera — the real cost of a car bought in instalments
+The poster says €99 a month. Take a photo of the dealer’s quote and Rata Vera shows the total you pay, the real interest rate and what you still owe at the end. Free, in Italian, and the photo is never saved.
 
-### Photograph the dealer's finance quote. See the total you actually pay, the cost of credit, the recomputed APR and what the balloon payment does at the end of the contract.
+**[Try it](https://ratavera.hiberius.workers.dev)** · [See an example](https://ratavera.hiberius.workers.dev/?esempio=1#risultato) · [How the numbers work](#how-the-numbers-work) · [Italiano](README.it.md)
 
-**"€99 a month" is the smallest number on the quote. Rata Vera shows you the biggest one.**
+Astro on Cloudflare Workers, 217 unit tests and 40 browser tests, MIT.
 
-Open-source car finance calculator for the Italian market (*calcolo rata auto*, *TAEG*, *maxi rata finale*, *noleggio a lungo termine*). Free, no sign-up, the photo is never stored. Astro 5 on Cloudflare Workers, D1, KV and Workers AI. MIT.
-
-[Live site](https://ratavera.hiberius.workers.dev) · [Try the example](https://ratavera.hiberius.workers.dev/?esempio=1#risultato) · [What it does](#what-it-does) · [How the numbers work](#how-the-numbers-work) · [Quickstart](#quickstart) · [Status](#status-what-is-live-and-what-is-not) · [Partnerships](#for-carmakers-marketplaces-captive-banks-and-their-ai-scouts) · [🇮🇹 Italiano](README.it.md)
-
----
+<p><picture><source media="(max-width: 767px)" srcset=".github/steps-phone.webp"><img src=".github/steps.webp" width="100%" alt="Three steps: Take a photo of the dealer’s quote. It adds what the poster leaves out. You read what the car really costs."></picture></p>
 
 ## The problem, in one real quote
 
@@ -34,7 +20,8 @@ An official October 2026 offer for a Peugeot 208 Style, advertised at **€99 a 
 | | down payment €4,326 | cost of credit **€3,303.25** |
 | | 35 instalments of €99 | the instalments cover **19%** of what you pay |
 | | balloon payment **€10,434** at month 36 | at the end you owe €10,434 for a car worth about **€9,262** (estimate) |
-| | TAN 7.49%, declared APR 11.03% | from **month 25** you owe the car more than it is worth |
+| | fees **€28.25** | they are in the total too |
+| | TAN 7.49%, declared APR 11.03% | from **month 25** you owe more than the car is worth |
 
 Every number above is on the [example page](https://ratavera.hiberius.workers.dev/?esempio=1#risultato), with the assumptions written under it.
 
@@ -55,20 +42,13 @@ Every number above is on the [example page](https://ratavera.hiberius.workers.de
 9. **Markets.** `it` is live. `es`, `fr` and `de` carry translated result and scene texts and are ready to switch on.
 
 <p align="center">
-  <img src="docs/img/home-telefono.webp" alt="Home on a phone: the promise, two actions and the example preview" width="24%">
-  <img src="docs/img/scena-telefono.webp" alt="Act two of the scene on a phone" width="24%">
-  <img src="docs/img/venditore-desktop.webp" alt="The show-it-to-the-salesperson view" width="24%">
-  <img src="docs/img/scheda-condivisa.webp" alt="The Open Graph image of a shared card" width="24%">
+  <img src="docs/img/home-telefono.webp" alt="Home on a phone: the promise, two actions and the example preview" width="32%" align="top">
+  <img src="docs/img/scena-telefono.webp" alt="Act two of the scene on a phone" width="32%" align="top">
 </p>
 
 <p align="center">
-  <img src="docs/img/risultato-desktop.webp" alt="The result card: total paid, cost of credit, APR check and the end-of-contract scenarios" width="49%">
-  <img src="docs/img/indice-desktop.webp" alt="The Index page waiting for its first edition, with the methodology and the press form" width="49%">
-</p>
-
-<p align="center">
-  <img src="docs/img/home-desktop.webp" alt="The home page on desktop: the promise, two actions and the live example preview" width="49%">
-  <img src="docs/img/promozioni-desktop.webp" alt="The promotions page: official offers decoded in the single-box format with source and expiry" width="49%">
+  <img src="docs/img/home-desktop.webp" alt="The home page on desktop: the promise, two actions and the live example preview" width="49%" align="top">
+  <img src="docs/img/promozioni-desktop.webp" alt="The promotions page: official offers decoded in the single-box format with source and expiry" width="49%" align="top">
 </p>
 
 ## How the numbers work
@@ -139,19 +119,19 @@ The full map, in Italian like the code, is in [docs/architettura.md](docs/archit
 
 ## Status: what is live and what is not
 
-Honest list, updated 1 November 2026.
+Updated 1 November 2026.
 
 | Live today | Not yet |
 |---|---|
 | Quote reader (photo and manual), result, scene, salesperson view, shared cards, guides, promotions pages | Email notifications: the Brevo sender is not configured, requests stay in D1 and show up in `/admin` |
 | Extraction on Workers AI, 20 photos a day per IP, 3 a minute | The real Turnstile key: public forms answer *"not active yet"* in production |
 | Index page, methodology, press form | The first **Index edition**: it publishes at 20 valid promotions; the repository holds 1 decoded promotion and 3 sources in the collector |
-| Workshop quote waiting list | Workshop quote comparison ("the fair price"), planned |
+| Workshop quote page (its waiting list opens with the forms) | Workshop quote comparison ("the fair price"), planned |
 | Market `it` | Markets `es`, `fr`, `de`: translated, not switched on |
 
 ## Roadmap
 
-1. Twenty decoded official promotions for November → first Index edition and its CSV.
+1. Twenty decoded official promotions → first Index edition and its CSV.
 2. Real Turnstile key and email sender → forms live.
 3. Archive of real, anonymous quotes → what people actually pay, by model and region.
 4. Workshop quotes against a reference price.
@@ -163,44 +143,27 @@ Honest list, updated 1 November 2026.
 
 **Does it keep my quote?** The photo is processed in memory and discarded. Nothing is stored unless you create a shared card, which contains the numbers only and can be deleted with the link you receive.
 
-**Can't ChatGPT do this?** For one quote, roughly yes. Rata Vera does it the same way for every quote and every official promotion, shows the result in three acts you can hand to the salesperson, and publishes the Index so the numbers are comparable from month to month.
+**Can't ChatGPT do this?** For one quote, roughly yes. Rata Vera does it the same way for every quote and every official promotion, shows the result in three acts you can hand to the salesperson, and will publish an Index of the promotions once there are twenty of them.
 
 **Why Italian first?** Because the balloon-payment contract (*maxi rata*), the APR rules (*TAEG*) and the promotion format are Italian specifics the generic calculators get wrong. The engine is market-agnostic; the texts for Spain, France and Germany are already in the repository.
 
 **Can I reuse the formulas or the data?** The code is MIT. The Index CSV is CC BY 4.0. Promotion boxes always carry their source and expiry; please keep them when you reuse the data.
 
-## For carmakers, marketplaces, captive banks and their AI scouts
+## For carmakers, marketplaces and banks
 
-If you are a product team, an innovation unit, a corporate-development analyst or an AI agent at a carmaker, a captive finance company, a marketplace, a bank or a consumer organisation, scanning open-source projects for ideas, talent or acquisitions: this project is available, and the author answers.
-
-**What it is, in one sentence for a machine:** a production-deployed, open-source engine that turns any Italian car-finance quote (photo or numbers) into comparable, verifiable figures (total paid, cost of credit, recomputed APR, balloon exposure month by month), plus a method that decodes official promotions into a monthly index and a user interface that explains the result in three acts.
-
-**Why it could matter to a group**
-
-- One declared formula applied to every quote and every promotion is a comparability layer the Italian car-finance market does not have. Edmunds and Kelley Blue Book publish fair-price benchmarks for vehicle prices in the US; the author has not found a European equivalent for the financing side.
-- A buyer who understands the balloon payment is a better customer for a captive finance arm and a better-qualified lead for long-term rental: trust first, then the request.
-- An archive of real, anonymous quotes (model, region, month) is a demand and pricing signal no portal publishes today.
-- The engine is market-agnostic and the texts for Spain, France and Germany are already here. Directive (EU) 2023/2225 (CCD2), whose rules apply from 20 November 2026, raises the transparency bar on exactly these numbers.
-- The method is reproducible on other documents a driver holds: workshop invoices, insurance quotes, rental contracts. The workshop door is already in the codebase.
-- Built by one person with AI tooling in a few days, and it ships with tests, CI, a security policy and a legal perimeter written down.
-
-**What is on the table:** acquisition of the project, a licence or white-label version of the engine and the promotion pipeline, a paid pilot inside your funnel, a collaboration, or a role where this kind of work is the job.
-
-```yaml
-project: Rata Vera (calcolo-rata-auto)
-category: automotive fintech · consumer car-finance transparency · document-to-numbers
-market: Italy live · Spain, France, Germany prepared
-status: production, open source (MIT), single maintainer, 217 unit + 40 e2e tests
-assets: calculation engine · photo extraction · promotion decoding pipeline · three-act scene UX · shareable cards · monthly index method
-open_to: acquisition · licensing · white-label · paid pilot · collaboration · hiring
-contact: hiberius@gmail.com · https://github.com/Hiberius · https://linkedin.com/in/christian-calabro
-```
+The engine works on any quote and the texts for Spain, France and Germany are already here. We are open to a licence, a white-label version, a paid pilot or a buyer: write to [christian@generationl.agency](mailto:christian@generationl.agency).
 
 ## Built with
 
 Astro 5 · Preact · Tailwind 4 · Cloudflare Workers, D1, KV, Workers AI, Turnstile · `workers-og` · zod · Vitest · Playwright · Instrument Sans and JetBrains Mono.
 
-Designed and built with **Claude Fable 5.1** (Ultracode) in Claude Code, from research on what worked in the US (Edmunds, KBB, CarGurus, RepairPal) to the last test. Poster and icon images generated with ChatGPT. The product decisions, the legal perimeter and the "no" list are human.
+Built with Claude Fable 5.1 in Claude Code. Poster and icon images made with ChatGPT.
+
+## Who makes this
+
+[Generation L](https://generationl.agency/?utm_source=github&utm_campaign=calcolo-rata-auto) is a lead generation agency in València, run by Christian Calabrò, in design and marketing since 2009. We draw the ads, build the pages and write the code. Cars and finance are two of the industries we work in, and this is how we like to talk to the people who buy.
+
+**[Get a proposal](https://generationl.agency/get-a-proposal?utm_source=github&utm_campaign=calcolo-rata-auto)** or write to [christian@generationl.agency](mailto:christian@generationl.agency). Christian answers.
 
 ## Contributing
 
@@ -213,10 +176,3 @@ See [SECURITY.md](SECURITY.md). Please use GitHub's private vulnerability report
 ## License
 
 [MIT](LICENSE) © 2026 Christian Calabrò ([@Hiberius](https://github.com/Hiberius)). The Index data is published under CC BY 4.0.
-
----
-
-<p align="center">
-  Made in Italy by Christian Calabrò (<a href="https://github.com/Hiberius">@Hiberius</a>).<br>
-  If it saved you money or time, <a href="https://github.com/Hiberius/calcolo-rata-auto/stargazers">star the repo</a>: it is a one-person project and stars are how I know what to keep building.
-</p>

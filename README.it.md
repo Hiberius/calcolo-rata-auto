@@ -34,7 +34,7 @@ Offerta ufficiale di ottobre 2026 per una Peugeot 208 Style, pubblicizzata a **9
 | | anticipo 4.326 € | costo del credito **3.303,25 €** |
 | | 35 rate da 99 € | le rate coprono il **19%** di quello che paghi |
 | | maxi rata **10.434 €** al mese 36 | alla fine devi 10.434 € per un'auto che vale circa **9.262 €** (stima) |
-| | TAN 7,49%, TAEG dichiarato 11,03% | dal **mese 25** devi all'auto più di quanto vale |
+| | TAN 7,49%, TAEG dichiarato 11,03% | dal **mese 25** devi ancora più soldi di quanti ne vale l'auto |
 
 Ogni numero qui sopra è nella [pagina dell'esempio](https://ratavera.hiberius.workers.dev/?esempio=1#risultato), con le ipotesi scritte sotto.
 
@@ -146,12 +146,12 @@ Elenco onesto, aggiornato al 1º novembre 2026.
 | Lettura del preventivo (foto e a mano), risultato, scena, vista per il venditore, schede condivise, guide, pagine delle promozioni | Le email di notifica: il mittente Brevo non è configurato, le richieste restano in D1 e si vedono in `/admin` |
 | Estrazione su Workers AI, 20 foto al giorno per IP, 3 al minuto | La chiave Turnstile vera: i moduli pubblici in produzione rispondono *«non ancora attivo»* |
 | Pagina dell'Indice, metodologia, modulo per la stampa | La prima **edizione dell'Indice**: esce a 20 promozioni valide; nel repository c'è 1 promozione decodificata e 3 fonti nel raccoglitore |
-| Lista d'attesa per i preventivi dell'officina | Il confronto dei preventivi dell'officina («il prezzo giusto»), in programma |
+| Pagina dei preventivi dell'officina (la lista d'attesa parte con i moduli) | Il confronto dei preventivi dell'officina («il prezzo giusto»), in programma |
 | Mercato `it` | Mercati `es`, `fr`, `de`: tradotti, non accesi |
 
 ## Prossimi passi
 
-1. Venti promozioni ufficiali di novembre decodificate → prima edizione dell'Indice e il suo CSV.
+1. Venti promozioni ufficiali decodificate → prima edizione dell'Indice e il suo CSV.
 2. Chiave Turnstile vera e mittente email → moduli attivi.
 3. Archivio di preventivi veri, anonimi → quanto paga davvero la gente, per modello e regione.
 4. Preventivi dell'officina contro un prezzo di riferimento.
@@ -193,7 +193,7 @@ market: Italia attiva · Spagna, Francia, Germania pronte
 status: produzione, open source (MIT), un solo manutentore, 217 test unitari + 40 e2e
 assets: motore di calcolo · estrazione dalla foto · pipeline delle promozioni · scena in tre atti · schede condivisibili · metodo dell'Indice mensile
 open_to: acquisizione · licenza · white-label · pilota a pagamento · collaborazione · assunzione
-contact: hiberius@gmail.com · https://github.com/Hiberius · https://linkedin.com/in/christian-calabro
+contact: christian@generationl.agency · https://github.com/Hiberius · https://linkedin.com/in/christian-calabro
 ```
 
 ## Costruito con
