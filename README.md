@@ -1,4 +1,4 @@
-<p><a href="https://ratavera.hiberius.workers.dev"><picture><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="€99 a month. And in total? A pink toy car with two price tags: 99 euro a month, and 18,253.25 euro in total."></picture></a></p>
+<p><a href="https://ratavera.hiberius.workers.dev"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset=".github/cover-still-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset=".github/cover-still.webp"><source media="(max-width: 767px)" srcset=".github/cover-phone.webp"><img src=".github/cover.webp" width="100%" alt="€99 a month. And in total? A pink toy car with two price tags: 99 euro a month, and 18,253.25 euro in total."></picture></a></p>
 
 # Rata Vera: what a car on instalments really costs
 
